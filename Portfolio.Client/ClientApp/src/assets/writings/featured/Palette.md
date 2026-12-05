@@ -10,5 +10,4 @@
     <div class="paragraph">I often spend months or years on a single work. So these paintings necessarily contain some of the hue and tonal character of other work. In the example above, a Handrail painting. And in this latest piece, some of the more recent paintings from <a href="/exhibits/death">A Death in the Family</a> clearly come through.</div>
     <img class="imageHorizontalWidth" src="/assets/images/palette/Palette.7.jpg" title="Palette" />
     <div class="label">2021 - 2023 : oil on ceramic plate : 11.75 inches diameter</div>
-    <div class="paragraph">For more of this work, see <a href="/exhibits/palette">the exhibit</a>.</div>
 </div>

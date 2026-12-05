@@ -26,5 +26,4 @@
     <div class="label">Winston : 2023 : pencil on paper : 9 x 12 inches</div>
     <img class="imageVerticalWidth" src="/assets/images/dogs/Figures.L.26.jpg" title="Winston" />
     <div class="label">Winston : 2023 : pencil on paper : 12 x 8 inches</div>
-    <div class="paragraph">For more of this work, see <a href="/exhibits/dogs">the exhibit</a>.</div>
 </div>
