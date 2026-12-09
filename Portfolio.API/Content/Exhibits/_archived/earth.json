@@ -1,0 +1,33 @@
+{
+  "ID": 18,
+  "Name": "—all earth, water, and sky",
+  "DescriptionFileName": "Earth.md",
+  "Order": 1,
+  "Anchor": "earth",
+  "Promo": {
+    "FileName": "Earth.jpg",
+    "FileNameLarge": "Earth.2.jpg"
+  },
+  "Works": [
+    {
+      "FileNameLarge": "Earth.1.jpg",
+      "Name": "—all earth, water, and sky",
+      "Description": "2020 - 2023 : oil on canvas : 96 x 5 inches"
+    },
+    {
+      "FileNameLarge": "Earth.2.jpg"
+    },
+    {
+      "FileNameLarge": "Earth.7.jpg"
+    },
+    {
+      "FileNameLarge": "Earth.8.jpg"
+    },
+    {
+      "FileNameLarge": "Earth.5.jpg"
+    },
+    {
+      "FileNameLarge": "Earth.4.jpg"
+    }
+  ]
+}

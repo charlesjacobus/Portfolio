@@ -1,9 +1,8 @@
 ﻿using System.Collections.Generic;
 using System.Linq;
 
-using Microsoft.Extensions.Configuration;
-
 using Portfolio.Business.Models;
+using Portfolio.Business.Providers.Content;
 
 namespace Portfolio.Business.Services
 {
@@ -17,8 +16,8 @@ namespace Portfolio.Business.Services
     public class WritingService
         : PortfolioItemService, IWritingService
     {
-        public WritingService(IConfiguration configuration)
-            : base(configuration) { }
+        public WritingService(IPortfolioContentProvider contentProvider)
+            : base(contentProvider) { }
 
         public Writing GetWriting(int id)
         {

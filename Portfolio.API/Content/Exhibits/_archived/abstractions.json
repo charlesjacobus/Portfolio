@@ -1,0 +1,107 @@
+{
+  "ID": 8,
+  "Name": "Various Abstractions",
+  "Order": 99,
+  "Anchor": "abstractions",
+  "Promo": {
+    "FileName": "Abstractions.jpg",
+    "FileNameLarge": "Abstractions.L.2.jpg",
+    "Description": "2006 : oil on oak panel : 6.5 x 10 inches"
+  },
+  "Works": [
+    {
+      "FileNameLarge": "Abstractions.L.17.jpg",
+      "Description": "1993 : oil on canvas : 28 x 22 inches"
+    },
+    {
+      "FileNameLarge": "Abstractions.L.6.jpg",
+      "Name": "from Three Panels",
+      "Description": "2002 : oil on panel : 11 x 14 inches"
+    },
+    {
+      "FileNameLarge": "Abstractions.L.1.jpg",
+      "Name": "from Django Parking",
+      "Description": "2006 : oil on sized linen : 11 x 11 inches"
+    },
+    {
+      "FileNameLarge": "Abstractions.L.2.jpg",
+      "Name": "from Five for Gene",
+      "Description": "2006 : oil on oak panel : 6.5 x 10 inches"
+    },
+    {
+      "FileNameLarge": "Abstractions.L.3.jpg",
+      "Name": "from The Garden",
+      "Description": "2006 : ink on paper : 5.5 x 5 inches"
+    },
+    {
+      "FileNameLarge": "Abstractions.L.4.jpg",
+      "Name": "Gray Area",
+      "Description": "2006 : oil on canvas : 27.25 x 20.5 inches"
+    },
+    {
+      "FileNameLarge": "Abstractions.L.5.jpg",
+      "Name": "Smoke Joke (detail)",
+      "Description": "2016 : oil on canvas : 72 x 5 inches"
+    },
+    {
+      "FileNameLarge": "Abstractions.L.7.jpg",
+      "Name": "from Three Tokens",
+      "Description": "2002 : oil on canvas : 22 x 18 inches"
+    },
+    {
+      "FileNameLarge": "Abstractions.L.8.jpg",
+      "Name": "from UFO Armada",
+      "Description": "2006 : pencil on paper : 11 x 8.5 inches"
+    },
+    {
+      "FileNameLarge": "Abstractions.L.3.png",
+      "Name": "from Shanghai Wendy",
+      "Description": "2016 : oil on sized canvas : 20 x 20 inches"
+    },
+    {
+      "FileNameLarge": "Abstractions.L.10.jpg",
+      "Description": "1994 : oil on canvas : 16 x 20 inches"
+    },
+    {
+      "FileNameLarge": "Abstractions.L.11.jpg",
+      "Name": "from Texas Landscapes",
+      "Description": "1990 : oil on canvas with plastic farm animals : 21 x 17 inches"
+    },
+    {
+      "FileNameLarge": "Abstractions.L.21.png",
+      "Name": "Penobscot and Sunflower",
+      "Description": "2006 : oil on sized linen : 8 x 8 inches (each)"
+    },
+    {
+      "FileNameLarge": "Abstractions.L.13.jpg",
+      "Description": "1990 : oil on canvas : 20 x 6 inches"
+    },
+    {
+      "FileNameLarge": "Abstractions.L.20.jpg",
+      "Name": "from A Death in the Family",
+      "Description": "2008 : oil on sized canvas : 96 x 5 inches"
+    },
+    {
+      "FileNameLarge": "Abstractions.L.18.jpg",
+      "Name": "Albuquerque",
+      "Description": "2005 : pencil and chalk on paper : 22.75 x 16.5 inches"
+    },
+    {
+      "FileNameLarge": "Abstractions.L.14.jpg",
+      "Description": "1996 : oil on canvas : 24 x 24 inches"
+    },
+    {
+      "FileNameLarge": "Abstractions.L.15.jpg",
+      "Description": "1990 : oil on wooden frame with paint tubes : 15 x 13 inches"
+    },
+    {
+      "FileNameLarge": "Abstractions.L.19.jpg",
+      "Description": "2008 : oil on ceramic plate : 10 inches diameter"
+    },
+    {
+      "FileNameLarge": "Abstractions.L.16.jpg",
+      "Name": "from Vox Populi",
+      "Description": "2005 : pencil on paper : 11 x 8.5 inches"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "ID": 9,
+  "Name": "Great Southwest",
+  "Order": 99,
+  "Anchor": "southwest",
+  "Promo": {
+    "FileName": "Southwest.jpg",
+    "FileNameLarge": "Southwest.L.2.jpg",
+    "Description": "2010 : oil on sized canvas : 40 x 26 inches"
+  },
+  "Works": [
+    {
+      "FileNameLarge": "Southwest.L.5.jpg",
+      "Name": "Austin",
+      "Description": "2010 : oil on sized canvas : 40 x 26 inches"
+    },
+    {
+      "FileNameLarge": "Southwest.L.2.jpg",
+      "Name": "Tulsa",
+      "Description": "2010 : oil on sized canvas : 40 x 26 inches"
+    },
+    {
+      "FileNameLarge": "Southwest.L.3.jpg",
+      "Name": "Tucson",
+      "Description": "2002 : oil on sized canvas : 40 x 26 inches"
+    },
+    {
+      "FileNameLarge": "Southwest.L.1.jpg",
+      "Name": "Fort Worth",
+      "Description": "2010 : oil on sized canvas : 40 x 26 inches"
+    },
+    {
+      "FileNameLarge": "Southwest.L.4.jpg",
+      "Name": "Albuquerque",
+      "Description": "2010 : oil on sized canvas : 40 x 26 inches"
+    }
+  ]
+}

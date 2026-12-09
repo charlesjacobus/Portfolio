@@ -1,0 +1,79 @@
+{
+  "ID": 3,
+  "Name": "Watershed / Relief House",
+  "DescriptionFileName": "Watershed.md",
+  "Order": 99,
+  "Anchor": "watershed",
+  "Promo": {
+    "FileName": "Watershed.jpg",
+    "FileNameLarge": "Watershed.L.2.jpg",
+    "Description": "1995 : pencil on paper : 11 x 8 inches"
+  },
+  "Works": [
+    {
+      "FileName": "Watershed.jpg",
+      "FileNameLarge": "Watershed.L.9.jpg",
+      "Description": "1995 : pencil on paper : 11 x 8 inches"
+    },
+    {
+      "FileNameLarge": "Watershed.L.10.jpg",
+      "Description": "1995 : pencil on paper : 11 x 8 inches"
+    },
+    {
+      "FileNameLarge": "Watershed.L.2.jpg",
+      "Description": "1995 : pencil on paper : 11 x 8 inches"
+    },
+    {
+      "FileNameLarge": "Watershed.L.4.jpg",
+      "Description": "1995 : pencil on paper : 11 x 8 inches"
+    },
+    {
+      "FileNameLarge": "Watershed.L.5.jpg",
+      "Description": "1995 : pencil on paper : 11 x 8 inches"
+    },
+    {
+      "FileNameLarge": "Watershed.L.6.jpg",
+      "Description": "1995 : pencil on paper : 11 x 8 inches"
+    },
+    {
+      "FileNameLarge": "Watershed.L.7.jpg",
+      "Description": "1995 : pencil on paper : 11 x 8 inches"
+    },
+    {
+      "FileNameLarge": "Watershed.L.8.jpg",
+      "Description": "1996 : pencil on paper : 11 x 8 inches"
+    },
+    {
+      "FileNameLarge": "Watershed.L.3.jpg",
+      "Description": "1996 : pencil on paper : 11 x 8 inches"
+    },
+    {
+      "FileNameLarge": "Watershed.L.12.jpg",
+      "Description": "1996 : pencil on paper : 11 x 8 inches"
+    },
+    {
+      "FileNameLarge": "Watershed.L.13.jpg",
+      "Description": "1996 : pencil on paper : 11 x 8 inches"
+    },
+    {
+      "FileNameLarge": "Watershed.L.18.jpg",
+      "Description": "1995 : pencil on paper : 11 x 8 inches"
+    },
+    {
+      "FileNameLarge": "Watershed.L.17.jpg",
+      "Description": "1996 : pencil on paper : 11 x 8 inches"
+    },
+    {
+      "FileNameLarge": "Watershed.L.19.jpg",
+      "Description": "1996 : pencil on paper : 11 x 8 inches"
+    },
+    {
+      "FileNameLarge": "Watershed.L.14.jpg",
+      "Description": "1996 : pencil on paper : 11 x 8 inches"
+    },
+    {
+      "FileNameLarge": "Watershed.L.1.jpg",
+      "Description": "1996 : pencil on paper : 11 x 8 inches"
+    }
+  ]
+}

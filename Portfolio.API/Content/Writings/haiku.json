@@ -1,0 +1,93 @@
+{
+  "ID": 2,
+  "Name": "New York Haiku",
+  "Order": 3,
+  "Anchor": "haiku",
+  "FileName": "__Introduction.md",
+  "Works": [
+    {
+      "Name": "Haikus I",
+      "FileName": "01.Haikus.md"
+    },
+    {
+      "Name": "Haibun I",
+      "FileName": "02.Haibun.md"
+    },
+    {
+      "Name": "Haikus II",
+      "FileName": "03.Haikus.md"
+    },
+    {
+      "Name": "Haibun II",
+      "FileName": "04.Haibun.md"
+    },
+    {
+      "Name": "Haikus III",
+      "FileName": "05.Haikus.md"
+    },
+    {
+      "Name": "Haibun III",
+      "FileName": "06.Haibun.md"
+    },
+    {
+      "Name": "Haikus IV",
+      "FileName": "07.Haikus.md"
+    },
+    {
+      "Name": "Haikus V",
+      "FileName": "08.Haikus.md"
+    },
+    {
+      "Name": "Haikus VI",
+      "FileName": "09.Haikus.md"
+    },
+    {
+      "Name": "Haibun IV",
+      "FileName": "10.Haibun.md"
+    },
+    {
+      "Name": "Haikus VII",
+      "FileName": "11.Haikus.md"
+    },
+    {
+      "Name": "Haibun V",
+      "FileName": "12.Haibun.md"
+    },
+    {
+      "Name": "Haikus VIII",
+      "FileName": "13.Haikus.md"
+    },
+    {
+      "Name": "Haibun VI",
+      "FileName": "14.Haibun.md"
+    },
+    {
+      "Name": "Haibun VII",
+      "FileName": "15.Haibun.md"
+    },
+    {
+      "Name": "Haikus IX",
+      "FileName": "16.Haikus.md"
+    },
+    {
+      "Name": "Haibun VIII",
+      "FileName": "17.Haibun.md"
+    },
+    {
+      "Name": "Haikus X",
+      "FileName": "18.Haikus.md"
+    },
+    {
+      "Name": "Haibun IX",
+      "FileName": "19.Haibun.md"
+    },
+    {
+      "Name": "Haikus XI",
+      "FileName": "20.Haikus.md"
+    },
+    {
+      "Name": "Boardwalk Zoetrope",
+      "FileName": "BoardwalkZoetrope.md"
+    }
+  ]
+}

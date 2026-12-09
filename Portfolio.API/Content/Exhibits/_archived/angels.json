@@ -1,0 +1,43 @@
+{
+  "ID": 13,
+  "Name": "Angels & Ghosts",
+  "Order": 3,
+  "Anchor": "angels",
+  "Promo": {
+    "FileName": "Angels.jpg",
+    "FileNameLarge": "Angels.2.jpg",
+    "Name": "Angels (detail)",
+    "Description": "2015 : oil on sized canvas"
+  },
+  "Works": [
+    {
+      "FileNameLarge": "Angels.1.png",
+      "Name": "Angels & Ghosts",
+      "Description": "2015 : oil on sized canvas : 96 x 5 inches (each)"
+    },
+    {
+      "FileNameLarge": "Angels.2.jpg",
+      "Name": "Angels (detail)"
+    },
+    {
+      "FileNameLarge": "Angels.3.jpg",
+      "Name": "Angels (detail)"
+    },
+    {
+      "FileNameLarge": "Angels.4.jpg",
+      "Name": "Angels (detail)"
+    },
+    {
+      "FileNameLarge": "Angels.5.jpg",
+      "Name": "Ghosts (detail)"
+    },
+    {
+      "FileNameLarge": "Angels.6.jpg",
+      "Name": "Ghosts (detail)"
+    },
+    {
+      "FileNameLarge": "Angels.7.jpg",
+      "Name": "Ghosts (detail)"
+    }
+  ]
+}

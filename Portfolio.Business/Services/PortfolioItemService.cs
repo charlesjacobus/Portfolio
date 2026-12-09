@@ -1,6 +1,4 @@
-﻿using System.Linq;
-
-using Microsoft.Extensions.Configuration;
+﻿using Portfolio.Business.Providers.Content;
 
 namespace Portfolio.Business.Services
 {
@@ -12,32 +10,14 @@ namespace Portfolio.Business.Services
     public abstract class PortfolioItemService
         : IPortfolioItemService
     {
-        private static Models.Portfolio _portfolio;
+        protected readonly IPortfolioContentProvider _contentProvider;
 
-        protected readonly IConfiguration _configuration;
-
-        public PortfolioItemService(IConfiguration configuration)
+        public PortfolioItemService(IPortfolioContentProvider contentProvider)
         {
-            _configuration = configuration;
+            _contentProvider = contentProvider;
         }
 
-        public Models.Portfolio Portfolio
-        {
-            get
-            {
-                if (_portfolio == null)
-                {
-                    _portfolio = Models.Portfolio.Create();
-                    _configuration.GetSection(nameof(Models.Portfolio)).Bind(_portfolio);
-
-                    if (!_portfolio.Exhibits.Any())
-                    {
-                        _portfolio = Models.Portfolio.Error();
-                    }
-                }
-
-                return _portfolio;
-            }
-        }
+        // Content is held in memory by the provider (a singleton), which replaces it as a whole when the content files change
+        public Models.Portfolio Portfolio => _contentProvider.Portfolio;
     }
 }

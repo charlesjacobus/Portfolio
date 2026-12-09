@@ -1,0 +1,78 @@
+{
+  "ID": 11,
+  "Name": "Leet",
+  "DescriptionFileName": "Leet.md",
+  "Order": 6,
+  "Anchor": "leet",
+  "Promo": {
+    "FileName": "Leet.jpg",
+    "FileNameLarge": "Leet.L.G.1.jpg"
+  },
+  "Works": [
+    {
+      "FileNameLarge": "Leet.L.G.2.jpg",
+      "Name": "Easter Sunday",
+      "Description": "2021 : oil on sized canvas : 42 x 30 inches"
+    },
+    {
+      "FileNameLarge": "Leet.L.G.2.D.2.jpg",
+      "Name": "Easter Sunday (detail)"
+    },
+    {
+      "FileNameLarge": "Leet.L.G.2.D.4.jpg",
+      "Name": "Easter Sunday (detail)"
+    },
+    {
+      "FileNameLarge": "Leet.L.G.3.jpg",
+      "Name": "The Dead Man",
+      "Description": "2021 : oil on sized canvas : 42 x 30 inches"
+    },
+    {
+      "FileNameLarge": "Leet.L.G.3.D.1.jpg",
+      "Name": "The Dead Man (detail)"
+    },
+    {
+      "FileNameLarge": "Leet.L.G.3.D.2.jpg",
+      "Name": "The Dead Man (detail)"
+    },
+    {
+      "FileNameLarge": "Leet.L.G.1.jpg",
+      "Name": "G",
+      "Description": "2015 : oil on sized canvas : 42 x 30 inches"
+    },
+    {
+      "FileNameLarge": "Leet.L.G.1.D.2.jpg",
+      "Name": "G (detail)"
+    },
+    {
+      "FileNameLarge": "Leet.L.G.1.D.3.jpg",
+      "Name": "G (detail)"
+    },
+    {
+      "FileNameLarge": "Leet.L.M.1.jpg",
+      "Name": "M",
+      "Description": "2015 : oil on sized canvas : 42 x 30 inches"
+    },
+    {
+      "FileNameLarge": "Leet.L.M.1.D.1.jpg",
+      "Name": "M (detail)"
+    },
+    {
+      "FileNameLarge": "Leet.L.M.1.D.3.jpg",
+      "Name": "M (detail)"
+    },
+    {
+      "FileNameLarge": "Leet.L.F.1.jpg",
+      "Name": "F",
+      "Description": "2015 : oil on sized canvas : 42 x 30 inches"
+    },
+    {
+      "FileNameLarge": "Leet.L.F.1.D.1.jpg",
+      "Name": "F (detail)"
+    },
+    {
+      "FileNameLarge": "Leet.L.F.1.D.3.jpg",
+      "Name": "F (detail)"
+    }
+  ]
+}

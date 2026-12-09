@@ -1,9 +1,8 @@
 ﻿using System.Collections.Generic;
 using System.Linq;
 
-using Microsoft.Extensions.Configuration;
-
 using Portfolio.Business.Models;
+using Portfolio.Business.Providers.Content;
 
 namespace Portfolio.Business.Services
 {
@@ -19,8 +18,8 @@ namespace Portfolio.Business.Services
     public class ExhibitService
         : PortfolioItemService, IExhibitService
     {
-        public ExhibitService(IConfiguration configuration)
-            : base(configuration) { }
+        public ExhibitService(IPortfolioContentProvider contentProvider)
+            : base(contentProvider) { }
 
         public Exhibit GetExhibit(int id)
         {

@@ -1,0 +1,133 @@
+{
+  "ID": 21,
+  "Name": "Western Mass",
+  "Description": "Since our move to Western Massachusetts, I've been inspired by the quiet natural beauty of every season. These selections are from one full year, June 2025-2026, mostly Hampden and Hampshire counties.",
+  "Order": 2,
+  "Anchor": "wma",
+  "Promo": {
+    "FileName": "WMA.jpg",
+    "FileNameLarge": "WMA_3434.jpg"
+  },
+  "Works": [
+    {
+      "FileNameLarge": "WMA_3412.jpg",
+      "Description": "2025-06 : oil on paper : 5 x 7 inches"
+    },
+    {
+      "FileNameLarge": "WMA_3437.jpg",
+      "Description": "2025-07 : oil on paper : 5.25 x 8.25 inches"
+    },
+    {
+      "FileNameLarge": "WMA_3424.jpg",
+      "Description": "2025-08 : oil on paper : 5 x 8 inches"
+    },
+    {
+      "FileNameLarge": "WMA_3415.jpg",
+      "Description": "2025-09 : oil on paper : 5 x 7 inches"
+    },
+    {
+      "FileNameLarge": "WMA_3407.jpg",
+      "Description": "2025-10 : oil on paper : 7 x 9.5 inches"
+    },
+    {
+      "FileNameLarge": "WMA_3410.jpg",
+      "Description": "2025-10 : oil on paper : 7 x 5 inches"
+    },
+    {
+      "FileNameLarge": "WMA_3411.jpg",
+      "Description": "2025-10 : oil on paper : 7 x 5 inches"
+    },
+    {
+      "FileNameLarge": "WMA_3432.jpg",
+      "Description": "2025-10 : oil on paper : 7 x 9.5 inches"
+    },
+    {
+      "FileNameLarge": "WMA_3435.jpg",
+      "Description": "2025-10 : oil on paper : 9.5 x 7.5 inches"
+    },
+    {
+      "FileNameLarge": "WMA_3433.jpg",
+      "Description": "2025-11 : oil on paper : 6 x 9 inches"
+    },
+    {
+      "FileNameLarge": "WMA_3434.jpg",
+      "Description": "2025-11 : oil on paper : 7 x 11 inches"
+    },
+    {
+      "FileNameLarge": "WMA_3436.jpg",
+      "Description": "2025-11 : oil on paper : 5 x 7 inches"
+    },
+    {
+      "FileNameLarge": "WMA_3439.jpg",
+      "Description": "2025-11 : oil on paper : 5 x 8 inches"
+    },
+    {
+      "FileNameLarge": "WMA_3408.jpg",
+      "Description": "2025-12 : oil on paper : 5 x 7 inches"
+    },
+    {
+      "FileNameLarge": "WMA_3422.jpg",
+      "Description": "2025-12 : oil on paper : 5 x 7 inches"
+    },
+    {
+      "FileNameLarge": "WMA_3426.jpg",
+      "Description": "2025-12 : oil on paper : 5 x 7 inches"
+    },
+    {
+      "FileNameLarge": "WMA_3431.jpg",
+      "Description": "2025-12 : oil on paper : 5 x 7 inches"
+    },
+    {
+      "FileNameLarge": "WMA_3438.jpg",
+      "Description": "2025-12 : oil on paper : 5 x 7 inches"
+    },
+    {
+      "FileNameLarge": "WMA_3406.jpg",
+      "Description": "2026-02 : oil on paper : 7 x 9.5 inches"
+    },
+    {
+      "FileNameLarge": "WMA_3427.jpg",
+      "Description": "2026-02 : oil on paper : 7 x 8 inches"
+    },
+    {
+      "FileNameLarge": "WMA_3409.jpg",
+      "Description": "2026-03 : oil on paper : 5 x 7 inches"
+    },
+    {
+      "FileNameLarge": "WMA_3414.jpg",
+      "Description": "2026-03 : oil on paper : 5 x 7 inches"
+    },
+    {
+      "FileNameLarge": "WMA_3413.jpg",
+      "Description": "2026-05 : oil on paper : 5 x 7 inches"
+    },
+    {
+      "FileNameLarge": "WMA_3417.jpg",
+      "Description": "2026-05 : oil on canvas : 6 x 8 inches"
+    },
+    {
+      "FileNameLarge": "WMA_3418.jpg",
+      "Description": "2026-05 : oil on canvas : 6 x 8 inches"
+    },
+    {
+      "FileNameLarge": "WMA_3419.jpg",
+      "Description": "2026-05 : oil on paper : 5 x 7 inches"
+    },
+    {
+      "FileNameLarge": "WMA_3420.jpg",
+      "Description": "2026-05 : oil on paper : 7 x 5 inches"
+    },
+    {
+      "FileNameLarge": "WMA_3421.jpg",
+      "Description": "2026-05 : oil on paper : 5 x 7 inches"
+    },
+    {
+      "FileNameLarge": "WMA_3429.jpg",
+      "Description": "2026-05 : oil on paper : 5 x 7 inches"
+    },
+    {
+      "FileNameLarge": "WMA_3430.jpg",
+      "Description": "2026-06 : oil on paper : 5 x 7 inches"
+    }
+  ]
+}
