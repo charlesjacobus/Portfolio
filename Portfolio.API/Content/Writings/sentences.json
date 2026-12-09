@@ -1,0 +1,105 @@
+{
+  "ID": 4,
+  "Name": "One Sentence Poems",
+  "Order": 2,
+  "Anchor": "sentences",
+  "FileName": "__Introduction.md",
+  "Works": [
+    {
+      "Name": "Arabesque",
+      "FileName": "Arabesque.md"
+    },
+    {
+      "Name": "Art",
+      "FileName": "Art.md"
+    },
+    {
+      "Name": "Baptistry",
+      "FileName": "Baptistry.md"
+    },
+    {
+      "Name": "Black Cat",
+      "FileName": "Black cat.md"
+    },
+    {
+      "Name": "Blueberries",
+      "FileName": "Blueberries.md"
+    },
+    {
+      "Name": "Cockroach",
+      "FileName": "Cockroach.md"
+    },
+    {
+      "Name": "Cookies",
+      "FileName": "Cookies.md"
+    },
+    {
+      "Name": "Corn",
+      "FileName": "Corn.md"
+    },
+    {
+      "Name": "Easter",
+      "FileName": "Easter.md"
+    },
+    {
+      "Name": "Hibiscus",
+      "FileName": "Hibiscus.md"
+    },
+    {
+      "Name": "Iced Coffee",
+      "FileName": "Iced coffee.md"
+    },
+    {
+      "Name": "Kimchi",
+      "FileName": "Kimchi.md"
+    },
+    {
+      "Name": "Knowledge",
+      "FileName": "Knowledge.md"
+    },
+    {
+      "Name": "Mirror",
+      "FileName": "Mirror.md"
+    },
+    {
+      "Name": "Numbers",
+      "FileName": "Numbers.md"
+    },
+    {
+      "Name": "Ramen",
+      "FileName": "Ramen.md"
+    },
+    {
+      "Name": "Revolutions",
+      "FileName": "Revolutions.md"
+    },
+    {
+      "Name": "Roses",
+      "FileName": "Roses.md"
+    },
+    {
+      "Name": "Salutation",
+      "FileName": "Salutation.md"
+    },
+    {
+      "Name": "Spaghetti",
+      "FileName": "Spaghetti.md"
+    },
+    {
+      "Name": "Spool Bed",
+      "FileName": "Spool bed.md"
+    },
+    {
+      "Name": "Suicide",
+      "FileName": "Suicide.md"
+    },
+    {
+      "Name": "Sunset",
+      "FileName": "Sunset.md"
+    },
+    {
+      "Name": "Television",
+      "FileName": "Television.md"
+    }
+  ]
+}

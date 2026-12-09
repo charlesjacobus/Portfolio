@@ -1,0 +1,59 @@
+{
+  "ID": 1,
+  "Name": "Basement Paintings",
+  "Description": "I made these small pictures after a brief hiatus from painting. The series title refers to the fact that I painted them in the basement of our Brooklyn brownstone apartment. With these paintings, I wanted to get back to simply seeing things.",
+  "Order": 5,
+  "Anchor": "basement",
+  "Promo": {
+    "FileName": "BasementPaintings.jpg",
+    "FileNameLarge": "BasementPaintings.18.jpg",
+    "Name": "Radishes",
+    "Description": "2001 : oil on panel : 7 x 9 inches"
+  },
+  "Works": [
+    {
+      "FileNameLarge": "BasementPaintings.18.jpg",
+      "Name": "Radishes",
+      "Description": "2001 : oil on panel : 7 x 9 inches"
+    },
+    {
+      "FileNameLarge": "BasementPaintings.17.jpg",
+      "Name": "Plums",
+      "Description": "2001 : oil on panel : 7 x 9 inches"
+    },
+    {
+      "FileNameLarge": "BasementPaintings.2.jpg",
+      "Name": "Pot",
+      "Description": "2001 : oil on panel : 10 x 8 inches"
+    },
+    {
+      "FileNameLarge": "BasementPaintings.8.jpg",
+      "Name": "Pipe and Pouch (The Rat)",
+      "Description": "2001 : oil on panel : 9 x 12 inches"
+    },
+    {
+      "FileNameLarge": "BasementPaintings.7.jpg",
+      "Name": "Daises",
+      "Description": "2001 : oil on canvas : 8 x 5 inches"
+    },
+    {
+      "FileNameLarge": "BasementPaintings.9.jpg",
+      "Description": "2001 : oil on canvas : 12 x 12 inches"
+    },
+    {
+      "FileNameLarge": "BasementPaintings.1.jpg",
+      "Name": "Half Full",
+      "Description": "2000 : oil on panel : 10 x 8 inches"
+    },
+    {
+      "FileNameLarge": "BasementPaintings.4.jpg",
+      "Name": "Daffodils",
+      "Description": "2001 : oil on panel : 12 x 9 inches"
+    },
+    {
+      "FileNameLarge": "BasementPaintings.13.jpg",
+      "Name": "Daffodils",
+      "Description": "2000 : oil on panel : 10 x 12 inches"
+    }
+  ]
+}

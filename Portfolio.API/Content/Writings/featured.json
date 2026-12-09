@@ -1,0 +1,37 @@
+{
+  "ID": 5,
+  "Name": "Features",
+  "Order": 1,
+  "Anchor": "featured",
+  "FileName": "__Introduction.md",
+  "Works": [
+    {
+      "Name": "The Dogs in My Life",
+      "FileName": "Dogs.md"
+    },
+    {
+      "Name": "Palette",
+      "FileName": "Palette.md"
+    },
+    {
+      "Name": "Galactic Model",
+      "FileName": "Galactic.md"
+    },
+    {
+      "Name": "Five for Gene",
+      "FileName": "Gene.md"
+    },
+    {
+      "Name": "Charcoal Sunsets",
+      "FileName": "Sunsets.md"
+    },
+    {
+      "Name": "Drawing",
+      "FileName": "Drawing.md"
+    },
+    {
+      "Name": "Monochrome",
+      "FileName": "Monochrome.md"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "ID": 14,
+  "Name": "The Italians",
+  "Description": "From the **Django Parking** series, which uses a weave pattern to reflect on the feminine, this work is an homage to an Italian aesthetic, whether the work of artists like Piero della Francesca and Giorgio Morandi or, more concretely, that incredible light on the loosely painted stucco and earthen terracotta outside our apartment window on the Via dei Santi Quattro.",
+  "Order": 99,
+  "Anchor": "italians",
+  "Promo": {
+    "FileName": "Italians.jpg",
+    "FileNameLarge": "Italians.2.jpg",
+    "Name": "The Italians (detail)",
+    "Description": "2018 : oil on canvas"
+  },
+  "Works": [
+    {
+      "FileName": null,
+      "FileNameLarge": "Italians.1.jpg",
+      "Name": "The Italians",
+      "Description": "2018 : oil on canvas : 68 x 84 inches"
+    },
+    {
+      "FileName": null,
+      "FileNameLarge": "Italians.2.jpg",
+      "Name": "The Italians (detail)"
+    },
+    {
+      "FileName": null,
+      "FileNameLarge": "Italians.3.jpg",
+      "Name": "The Italians (detail)"
+    },
+    {
+      "FileName": null,
+      "FileNameLarge": "Italians.4.jpg",
+      "Name": "The Italians (detail)"
+    },
+    {
+      "FileName": null,
+      "FileNameLarge": "Italians.5.jpg",
+      "Name": "The Italians (detail)"
+    },
+    {
+      "FileName": null,
+      "FileNameLarge": "Italians.6.jpg",
+      "Name": "The Italians (detail)"
+    }
+  ]
+}

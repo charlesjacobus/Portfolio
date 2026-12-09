@@ -1,0 +1,41 @@
+{
+  "ID": 4,
+  "Name": "Palette",
+  "Order": 5,
+  "Anchor": "palette",
+  "Promo": {
+    "FileName": "Palette.jpg",
+    "FileNameLarge": "Palette.7.jpg",
+    "Description": "2023 : oil on ceramic plate : 11.75 inches diameter"
+  },
+  "Works": [
+    {
+      "FileNameLarge": "Palette.7.jpg",
+      "Description": "2023 : oil on ceramic plate : 11.75 inches diameter"
+    },
+    {
+      "FileNameLarge": "Palette.1.jpg",
+      "Description": "2008 : oil on ceramic plate : 10 inches diameter"
+    },
+    {
+      "FileNameLarge": "Palette.2.jpg",
+      "Description": "2008 : oil on ceramic plate : 10 inches diameter"
+    },
+    {
+      "FileNameLarge": "Palette.3.jpg",
+      "Description": "1998 - 2000 : oil on wood platter : 12 inches diameter"
+    },
+    {
+      "FileNameLarge": "Palette.4.jpg",
+      "Description": "1994 - 2001 : oil on handmade wood palette : 5 x 15 inches"
+    },
+    {
+      "FileNameLarge": "Palette.5.jpg",
+      "Description": "2008 : oil on ceramic plate : 10.5 inches diameter"
+    },
+    {
+      "FileNameLarge": "Palette.6.jpg",
+      "Description": "2021 : oil on ceramic plate : 11.5 inches diameter"
+    }
+  ]
+}

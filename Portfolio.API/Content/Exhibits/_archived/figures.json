@@ -1,0 +1,61 @@
+{
+  "ID": 16,
+  "Name": "Figures",
+  "Order": 99,
+  "Anchor": "figures",
+  "Promo": {
+    "FileName": "Figures.jpg",
+    "FileNameLarge": "Figures.1.jpg",
+    "Description": "2000 : Pencil on paper"
+  },
+  "Works": [
+    {
+      "FileNameLarge": "Figures.1.jpg",
+      "Description": "2000 : Pencil on paper"
+    },
+    {
+      "FileNameLarge": "Figures.2.jpg",
+      "Description": "Pencil on paper"
+    },
+    {
+      "FileNameLarge": "Figures.3.jpg",
+      "Description": "Pencil on paper"
+    },
+    {
+      "FileNameLarge": "Figures.4.jpg",
+      "Description": "Pencil on paper"
+    },
+    {
+      "FileNameLarge": "Figures.5.jpg",
+      "Description": "2000 : Pencil on paper"
+    },
+    {
+      "FileNameLarge": "Figures.8.jpg",
+      "Description": "2005 : Pencil on paper"
+    },
+    {
+      "FileNameLarge": "Figures.9.jpg",
+      "Description": "Pencil on paper"
+    },
+    {
+      "FileNameLarge": "Figures.10.jpg",
+      "Description": "Pencil on paper"
+    },
+    {
+      "FileNameLarge": "Figures.11.jpg",
+      "Description": "Chalk on paper"
+    },
+    {
+      "FileNameLarge": "Figures.12.jpg",
+      "Description": "Pencil on paper"
+    },
+    {
+      "FileNameLarge": "Figures.13.jpg",
+      "Description": "Pencil on paper"
+    },
+    {
+      "FileNameLarge": "Figures.14.jpg",
+      "Description": "2005 : Pencil on paper"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "ID": 12,
+  "Name": "Django Parking",
+  "Order": 99,
+  "Anchor": "django",
+  "Promo": {
+    "FileName": "Django.jpg",
+    "FileNameLarge": "Django.3.jpg",
+    "Description": "2006 : oil on sized linen : 11 x 11 inches"
+  },
+  "Works": [
+    {
+      "FileNameLarge": "Django.3.png",
+      "Name": "Silver Lining",
+      "Description": "2006 : oil on sized linen : 11 x 11 inches"
+    },
+    {
+      "FileNameLarge": "Django.4.jpg",
+      "Name": "Mothership",
+      "Description": "2018 : oil on sized canvas : 60 x 40 inches"
+    },
+    {
+      "FileNameLarge": "Django.1.jpg",
+      "Name": "Django Parking",
+      "Description": "2006 : oil on sized linen : 11 x 11 inches"
+    },
+    {
+      "FileNameLarge": "Django.5.jpg",
+      "Name": "Albuquerque",
+      "Description": "2005 : pencil and chalk on paper : 22.75 x 16.5 inches"
+    },
+    {
+      "FileNameLarge": "Django.6.jpg",
+      "Description": "2005 : pencil on paper : 12.5 x 14.5 inches"
+    },
+    {
+      "FileNameLarge": "Django.2.png",
+      "Name": "Penobscot and Sunflower",
+      "Description": "2006 : oil on sized linen : 8 x 8 inches (each)"
+    },
+    {
+      "FileNameLarge": "Django.7.jpg",
+      "Description": "2005 : pencil on paper : 14 x 16 inches"
+    }
+  ]
+}

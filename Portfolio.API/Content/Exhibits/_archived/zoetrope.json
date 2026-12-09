@@ -1,0 +1,56 @@
+{
+  "ID": 5,
+  "Name": "Boardwalk Zoetrope",
+  "DescriptionFileName": "BoardwalkZoetrope.md",
+  "Order": 99,
+  "Anchor": "zoetrope",
+  "Promo": {
+    "FileName": "Haiga.jpg",
+    "FileNameLarge": "Haiga.L.7.jpg",
+    "Description": "2019 : ink on paper : 7 x 4.25 inches"
+  },
+  "TextIsDefault": true,
+  "Works": [
+    {
+      "FileName": "Haiga.jpg",
+      "FileNameLarge": "Haiga.L.1.jpg",
+      "Description": "2019 : ink on paper : 7 x 4.25 inches"
+    },
+    {
+      "FileNameLarge": "Haiga.L.2.jpg",
+      "Description": "2019 : ink on paper : 7 x 4.25 inches"
+    },
+    {
+      "FileNameLarge": "Haiga.L.3.jpg",
+      "Description": "2019 : ink on paper : 7 x 4.25 inches"
+    },
+    {
+      "FileNameLarge": "Haiga.L.4.jpg",
+      "Description": "2019 : ink on paper : 7 x 4.25 inches"
+    },
+    {
+      "FileNameLarge": "Haiga.L.5.jpg",
+      "Description": "2019 : ink on paper : 7 x 4.25 inches"
+    },
+    {
+      "FileNameLarge": "Haiga.L.6.jpg",
+      "Description": "2019 : ink on paper : 7 x 4.25 inches"
+    },
+    {
+      "FileNameLarge": "Haiga.L.7.jpg",
+      "Description": "2019 : ink on paper : 7 x 4.25 inches"
+    },
+    {
+      "FileNameLarge": "Haiga.L.8.jpg",
+      "Description": "2019 : ink on paper : 7 x 4.25 inches"
+    },
+    {
+      "FileNameLarge": "Haiga.L.9.jpg",
+      "Description": "2019 : ink on paper : 7 x 4.25 inches"
+    },
+    {
+      "FileNameLarge": "Haiga.L.10.jpg",
+      "Description": "2019 : ink on paper : 7 x 4.25 inches"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "ID": 10,
+  "Name": "Highchair for Triplets",
+  "DescriptionFileName": "Highchair.md",
+  "Order": 99,
+  "Anchor": "highchair",
+  "Promo": {
+    "FileName": "Highchair.jpg",
+    "FileNameLarge": "Highchair.L.7.jpg",
+    "Description": "1992 : maple, felt, and plastic rhinestones : 72 x 12 x 15 inches"
+  },
+  "Works": [
+    {
+      "FileNameLarge": "Highchair.L.32.jpg",
+      "Description": "bound drawings : 1992 : pencil on paper : 9.5 x 12 inches"
+    },
+    {
+      "FileNameLarge": "Highchair.L.7.jpg",
+      "Description": "1992 : pencil on paper"
+    },
+    {
+      "FileNameLarge": "Highchair.L.4.jpg",
+      "Description": "1992 : maple, felt, and plastic rhinestones: 72 x 12 x 15 inches"
+    },
+    {
+      "FileNameLarge": "Highchair.L.39.jpg",
+      "Description": "1992 : maple, felt, and plastic rhinestones: 72 x 12 x 15 inches"
+    },
+    {
+      "FileNameLarge": "Highchair.L.9.jpg",
+      "Description": "1992 : pencil on paper : 9.5 x 5 inches"
+    },
+    {
+      "FileNameLarge": "Highchair.L.11.jpg",
+      "Description": "1992 : pencil on paper : 11 x 8.5 inches"
+    },
+    {
+      "FileNameLarge": "Highchair.L.25.jpg",
+      "Description": "1992 : pencil on paper : 12 x 9 inches"
+    },
+    {
+      "FileNameLarge": "Highchair.L.15.jpg",
+      "Description": "1992 : pencil on paper : 12 x 9 inches"
+    },
+    {
+      "FileNameLarge": "Highchair.L.8.jpg",
+      "Description": "1992 : pencil on paper : 19 x 12 inches"
+    },
+    {
+      "FileNameLarge": "Highchair.L.17.jpg",
+      "Description": "1992 : pencil on paper : 12 x 9 inches"
+    },
+    {
+      "FileNameLarge": "Highchair.L.20.jpg",
+      "Description": "1992 : pencil on paper : 12 x 9 inches"
+    },
+    {
+      "FileNameLarge": "Highchair.L.22.jpg",
+      "Description": "1992 : pencil on paper : 9 x 12 inches"
+    },
+    {
+      "FileNameLarge": "Highchair.L.23.jpg",
+      "Description": "1992 : pencil on paper : 9 x 12 inches"
+    },
+    {
+      "FileNameLarge": "Highchair.L.10.jpg",
+      "Description": "1992 : pencil on paper : 10 x 8 inches"
+    },
+    {
+      "FileNameLarge": "Highchair.L.30.jpg",
+      "Description": "1992 : pencil on paper : 8 x 10 inches"
+    },
+    {
+      "FileNameLarge": "Highchair.L.31.jpg"
+    }
+  ]
+}

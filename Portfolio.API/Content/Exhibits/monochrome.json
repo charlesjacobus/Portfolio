@@ -1,0 +1,83 @@
+{
+  "ID": 20,
+  "Name": "Monochrome",
+  "DescriptionFileName": "Monochrome.md",
+  "Order": 1,
+  "Anchor": "monochrome",
+  "Promo": {
+    "FileName": "Monochrome.jpg",
+    "FileNameLarge": "Monochrome.13.jpg"
+  },
+  "Works": [
+    {
+      "FileNameLarge": "Monochrome.01.jpg",
+      "Name": "from Texas Landscapes",
+      "Description": "1990 : oil on canvas with plastic farm animals : 22 x 17.5 inches"
+    },
+    {
+      "FileNameLarge": "Monochrome.02.jpg",
+      "Name": "from Still Lifes",
+      "Description": "1990 : oil on framed canvas with paint tubes : 12 x 10 inches"
+    },
+    {
+      "FileNameLarge": "Monochrome.03.jpg",
+      "Name": "Galactic Model",
+      "Description": "1991 - 1992 : oil on canvas : 11 x 12 inches"
+    },
+    {
+      "FileNameLarge": "Monochrome.04.jpg",
+      "Name": "Felt Painting #1",
+      "Description": "1993 : oil on canvas : 25 x 5 inches"
+    },
+    {
+      "FileNameLarge": "Monochrome.14.jpg",
+      "Name": "Untitled",
+      "Description": "1993 : oil and varnish on board : 44 x 4 inches"
+    },
+    {
+      "FileNameLarge": "Monochrome.05.jpg",
+      "Name": "Untitled",
+      "Description": "1994 : oil on canvas : 24 x 36 inches"
+    },
+    {
+      "FileNameLarge": "Monochrome.06.jpg",
+      "Name": "Handrail Painting",
+      "Description": "1995 : oil on canvas : 62 x 62 inches"
+    },
+    {
+      "FileNameLarge": "Monochrome.07.jpg",
+      "Name": "Untitled",
+      "Description": "2004 : oil on board : 11 x 14 inches"
+    },
+    {
+      "FileNameLarge": "Monochrome.08.jpg",
+      "Name": "from Vox Populi",
+      "Description": "2005 : charcoal on paper : 11 x 8.5 inches"
+    },
+    {
+      "FileNameLarge": "Monochrome.09.jpg",
+      "Name": "Gray Area",
+      "Description": "2006 : oil on canvas : 27.25 x 20.5 inches"
+    },
+    {
+      "FileNameLarge": "Monochrome.10.jpg",
+      "Name": "Django Parking",
+      "Description": "2006 : oil on sized linen : 11 x 11 inches"
+    },
+    {
+      "FileNameLarge": "Monochrome.11.jpg",
+      "Name": "A Death in the Family",
+      "Description": "2008 : oil on sized canvas : 86 x 5 inches"
+    },
+    {
+      "FileNameLarge": "Monochrome.12.jpg",
+      "Name": "Haiga",
+      "Description": "2020 : ink on paper : 7 x 4 inches"
+    },
+    {
+      "FileNameLarge": "Monochrome.13.jpg",
+      "Name": "R-44",
+      "Description": "2023 : oil on canvas : 8 x 8 inches"
+    }
+  ]
+}

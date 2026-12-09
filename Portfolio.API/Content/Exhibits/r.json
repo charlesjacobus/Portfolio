@@ -1,0 +1,88 @@
+{
+  "ID": 17,
+  "Name": "R",
+  "DescriptionFileName": "R.md",
+  "Order": 99,
+  "Anchor": "r",
+  "Promo": {
+    "FileName": "R.jpg",
+    "FileNameLarge": "R-75.jpg"
+  },
+  "Works": [
+    {
+      "FileNameLarge": "R-25.jpg"
+    },
+    {
+      "FileNameLarge": "R-28.jpg"
+    },
+    {
+      "FileNameLarge": "R-29.jpg"
+    },
+    {
+      "FileNameLarge": "R-38.jpg"
+    },
+    {
+      "FileNameLarge": "R-41.jpg"
+    },
+    {
+      "FileNameLarge": "R-43.jpg"
+    },
+    {
+      "FileNameLarge": "R-46.jpg"
+    },
+    {
+      "FileNameLarge": "R-48.jpg"
+    },
+    {
+      "FileNameLarge": "R-50.jpg"
+    },
+    {
+      "FileNameLarge": "R-52.jpg"
+    },
+    {
+      "FileNameLarge": "R-53.jpg"
+    },
+    {
+      "FileNameLarge": "R-54.jpg"
+    },
+    {
+      "FileNameLarge": "R-60.jpg"
+    },
+    {
+      "FileNameLarge": "R-61.jpg"
+    },
+    {
+      "FileNameLarge": "R-62.jpg"
+    },
+    {
+      "FileNameLarge": "R-64.jpg"
+    },
+    {
+      "FileNameLarge": "R-75.jpg"
+    },
+    {
+      "FileNameLarge": "R-77.jpg"
+    },
+    {
+      "FileNameLarge": "R-78.jpg"
+    },
+    {
+      "FileNameLarge": "R-80.jpg"
+    },
+    {
+      "FileNameLarge": "R-83.jpg"
+    },
+    {
+      "FileNameLarge": "R-86.jpg"
+    },
+    {
+      "FileNameLarge": "R-88.jpg"
+    },
+    {
+      "FileNameLarge": "R-95.jpg"
+    },
+    {
+      "FileNameLarge": "R-96.jpg"
+    }
+  ]
+}

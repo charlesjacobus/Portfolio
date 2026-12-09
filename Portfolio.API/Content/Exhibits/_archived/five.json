@@ -1,0 +1,34 @@
+{
+  "ID": 7,
+  "Name": "Five for Gene",
+  "Description": "Five of five for five fingers, these panels are reflections on a faraway friend who taught me with a simple postcard that tactility is as much about seeing.",
+  "Order": 99,
+  "Anchor": "five",
+  "Promo": {
+    "FileName": "Five.jpg",
+    "FileNameLarge": "Five.L.3.jpg",
+    "Description": "2006 : oil on oak panel : 6.5 x 10 inches"
+  },
+  "Works": [
+    {
+      "FileNameLarge": "Five.L.1.jpg",
+      "Description": "2006 : oil on oak panel : 6.5 x 10 inches"
+    },
+    {
+      "FileNameLarge": "Five.L.2.jpg",
+      "Description": "2006 : oil on oak panel : 6.5 x 10 inches"
+    },
+    {
+      "FileNameLarge": "Five.L.3.jpg",
+      "Description": "2006 : oil on oak panel : 6.5 x 10 inches"
+    },
+    {
+      "FileNameLarge": "Five.L.4.jpg",
+      "Description": "2006 : oil on oak panel : 6.5 x 10 inches"
+    },
+    {
+      "FileNameLarge": "Five.L.5.jpg",
+      "Description": "2006 : oil on oak panel : 6.5 x 10 inches"
+    }
+  ]
+}

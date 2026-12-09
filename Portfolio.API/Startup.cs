@@ -13,6 +13,7 @@ using Microsoft.OpenApi;
 
 using Portfolio.Api.Builders;
 using Portfolio.Business.Models;
+using Portfolio.Business.Providers.Content;
 using Portfolio.Business.Services;
 using Portfolio.Business.Services.Health;
 using Portfolio.Business.Serializers;
@@ -63,6 +64,8 @@ namespace Portfolio.Api
                     });
             });
 
+            // Portfolio content (about, exhibits and writings) is read from JSON files and held in memory; see PortfolioContentProvider
+            services.AddSingleton<IPortfolioContentProvider, PortfolioContentProvider>();
             services.AddSingleton<IPortfolioService, PortfolioService>();
             services.AddSingleton<ILeetService, LeetService>();
             services.AddSingleton<IExhibitService, ExhibitService>();
@@ -106,6 +109,9 @@ namespace Portfolio.Api
             {
                 app.UseDeveloperExceptionPage();
             }
+
+            // Load content at startup, so that the first request is fast and a content problem fails the startup rather than a request
+            app.ApplicationServices.GetRequiredService<IPortfolioContentProvider>();
 
             app.UseRouting();
 
